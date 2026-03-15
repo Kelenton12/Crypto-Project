@@ -1,0 +1,12 @@
+
+STEP 1
+pip install -r requirements.txt
+
+STEP 2
+python setup_db.py
+
+STEP 3
+python data_collection.py
+
+STEP 4
+streamlit run app.py
